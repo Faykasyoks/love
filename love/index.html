@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Love ❤️‍🔥</title>
+  <style>
+    :root {
+      --bg: #1a001f;
+      --accent: #ff3366;
+      --rose: #ff4d79;
+      --rose-light: #ff99b3;
+      --heart: #ff3366;
+      --text: #fff8fb;
+      --glow: #ff3366;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at 50% 30%, #330030 0%, #0a0010 80%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text);
+      overflow: hidden;
+      animation: backgroundGlow 6s ease-in-out infinite alternate;
+    }
+
+    @keyframes backgroundGlow {
+      0% { background: radial-gradient(circle at 50% 30%, #330030 0%, #0a0010 80%); }
+      100% { background: radial-gradient(circle at 50% 30%, #550040 0%, #200020 80%); }
+    }
+
+    .container { text-align: center; padding: 20px; }
+
+    .garden {
+      position: relative;
+      width: 350px;
+      height: 350px;
+      margin: 0 auto 20px;
+      animation: floatGarden 6s ease-in-out infinite;
+    }
+
+    @keyframes floatGarden {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .rose {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100px;
+      height: 100px;
+      transform-origin: center;
+      filter: drop-shadow(0 0 20px var(--glow));
+    }
+
+    .rose .petal {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 60px;
+      height: 90px;
+      background: radial-gradient(circle at 30% 30%, var(--rose-light), var(--rose));
+      border-radius: 60px 60px 10px 10px;
+      transform-origin: bottom center;
+      box-shadow: 0 5px 20px rgba(255, 51, 102, 0.5);
+      animation: pulse 3s infinite ease-in-out;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 10px #ff5580); }
+      50% { transform: scale(1.1); filter: drop-shadow(0 0 20px #ff99b3); }
+    }
+
+    .p1 { transform: rotate(0deg) translateY(-70px) rotate(0deg); }
+    .p2 { transform: rotate(45deg) translateY(-70px) rotate(-45deg); }
+    .p3 { transform: rotate(90deg) translateY(-70px) rotate(-90deg); }
+    .p4 { transform: rotate(135deg) translateY(-70px) rotate(-135deg); }
+    .p5 { transform: rotate(180deg) translateY(-70px) rotate(-180deg); }
+    .p6 { transform: rotate(225deg) translateY(-70px) rotate(-225deg); }
+    .p7 { transform: rotate(270deg) translateY(-70px) rotate(-270deg); }
+    .p8 { transform: rotate(315deg) translateY(-70px) rotate(-315deg); }
+
+    .center-heart {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 120px;
+      height: 120px;
+      transform: translate(-50%, -50%);
+      display: grid;
+      place-items: center;
+      animation: heartbeat 2.5s infinite ease-in-out;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); filter: drop-shadow(0 0 15px #ff6699); }
+      50% { transform: translate(-50%, -50%) scale(1.15); filter: drop-shadow(0 0 30px #ff99b3); }
+    }
+
+    .center-heart::before,
+    .center-heart::after {
+      content: '';
+      position: absolute;
+      width: 60px;
+      height: 100px;
+      background: var(--heart);
+      border-radius: 60px 60px 0 0;
+    }
+
+    .center-heart::before {
+      transform: rotate(-45deg);
+      transform-origin: 0 100%;
+      left: 0;
+    }
+
+    .center-heart::after {
+      transform: rotate(45deg);
+      transform-origin: 100% 100%;
+      left: 60px;
+    }
+
+    .center-heart span {
+      position: absolute;
+      color: white;
+      font-weight: 700;
+      font-size: 18px;
+      text-align: center;
+      width: 100%;
+      top: 50%;
+      transform: translateY(-50%);
+      text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+
+    .message {
+      max-width: 500px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(255, 51, 102, 0.4);
+      backdrop-filter: blur(5px);
+    }
+
+    .message h2 {
+      margin: 0 0 10px;
+      font-size: 22px;
+      color: #ff99b3;
+      text-shadow: 0 0 10px #ff3366;
+    }
+
+    .message p {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .photos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .photo {
+      background: #2a0030;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 10px #ff3366;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 90px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="garden">
+      <div class="rose">
+        <div class="petal p1"></div>
+        <div class="petal p2"></div>
+        <div class="petal p3"></div>
+        <div class="petal p4"></div>
+        <div class="petal p5"></div>
+        <div class="petal p6"></div>
+        <div class="petal p7"></div>
+        <div class="petal p8"></div>
+        <div class="center-heart"><span>❤️‍🔥 You chose me ❤️‍🔥</span></div>
+      </div>
+    </div>
+
+    <div class="message">
+      <h2>My Love</h2>
+      <p>
+        Every day, I thank heaven that you chose me when you had many choices.<br>
+        Your love lights up my soul like a flame that never fades.<br>
+        You’ve given my heart peace, passion, and purpose — and I’ll keep loving you endlessly. ❤️‍🔥
+      </p>
+
+      <div class="photos">
+        <div class="photo"><img src="/loves/jay&fay3.jpg" alt="photo 1" onerror="this.parentElement.innerText='Add photo1.jpg'" /></div>
+        <div class="photo"><img src="/loves/me4.jpg" alt="photo 2" onerror="this.parentElement.innerText='Add photo2.jpg'" /></div>
+        <div class="photo"><img src="/loves/me7.jpg" alt="photo 3" onerror="this.parentElement.innerText='Add photo3.jpg'" /></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
